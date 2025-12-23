@@ -1,0 +1,12 @@
+{
+  "name": "Protect Bot V14",
+  "version": "1.0.0",
+  "description": "Un bot Discord puissant de protection et modération propulsé par discord.js v14.25.1 et Quick.DB v9.1.7.",
+  "author": "Henelio",
+  "dependencies": {
+    "better-sqlite3": "^12.5.0",
+    "discord.js": "^14.25.1",
+    "fs": "^0.0.1-security",
+    "quick.db": "^9.1.7"
+  }
+}
